@@ -3,7 +3,7 @@
 A secure network for a diagnostic company with two sample collection
 centers, a head office and a laboratory, built in Cisco Packet Tracer.
 
-![Network topology](topology.png)
+![Network topology](Medical_Diagnostic_Laboratory_Network_Topology.png)
 
 ## Devices
 - 5 Cisco 2911 routers
